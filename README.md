@@ -1,5 +1,7 @@
 ## Age of Empires III: Definitive Edition — Mods of the Year 2026.
 
+<img width="1280" height="720" alt="a256209d-2303-4b73-988e-ab7487cbaf26" src="https://github.com/user-attachments/assets/4eca71c3-8a6d-4eb5-a669-24f25d868cde" />
+
 **MOTY2026** is a unified 2026 snapshot modpack for *Age of Empires III: Definitive Edition* that merges three major community overhauls: **Abstract Nations Plus (ANP)**, **Age Of The World (AOTW)**, and **Age of Pirates (AOP)**. It brings together their civilizations, units, maps, and content with cross-mod compatibility fixes for technologies, unit tags, UI, and AI behavior on land and water maps. All original assets and designs belong to the respective authors of ANP (me), AOTW, and AOP.
 
 - **ANP Discord:** https://discord.gg/XmqunzurmH
