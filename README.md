@@ -1,4 +1,4 @@
-## Age of Empires III: Definitive Edition — Mods of the Year 2026.
+## Age of Empires III: Definitive Edition — Mods of the Year 2026 (temporarily without multiplayer)
 
 <img width="1280" height="720" alt="a256209d-2303-4b73-988e-ab7487cbaf26" src="https://github.com/user-attachments/assets/4eca71c3-8a6d-4eb5-a669-24f25d868cde" />
 
@@ -18,6 +18,8 @@
 3. Launch *Age of Empires III: DE* → **Tools → Mods → Local Mods** → enable **`MOTY2026`** and restart the game.
 
 *(Manual install: download `MOTY2026.7z.001–.004` into one folder and extract `.001` with 7-Zip into `%USERPROFILE%\Games\Age of Empires 3 DE\<SteamID>\mods\local\`.)*
+
+> **Multiplayer Note:** Online multiplayer is **currently unsupported / experimental**. While matches can start on some AOP maps (e.g. *Australia*), we hit an instant start-of-game desync on vanilla *Great Plains* even with matching CRCs. For now, **Singleplayer / Skirmish vs AI** is the recommended way to play — MP debugging will continue during to next updates.
 
 ## MOTY2026: Merge Breakdown
 
